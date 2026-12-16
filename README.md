@@ -80,4 +80,19 @@ Author
 
 MSc Environmental Planning, Technische Universität Berlin
 
+
+## Project Visuals
+
+### GIS Workflow
+
+![GIS workflow for forest biomass and carbon analysis](images/gis_workflow_forest_biomass_carbon.png)
+
+### Forest Biomass Maps
+
+![Selected aboveground biomass maps from Eifel and Hainich forests](images/selected_forest_agb_maps.png)
+
+### Temporal Biomass Comparison – Hainich National Park
+
+![Temporal comparison of aboveground biomass in Hainich National Park](images/hainich_temporal_agb_comparison.png)
+
 Research interests: Forest ecology, remote sensing, LiDAR, forest biomass, carbon dynamics and geospatial analysis.
