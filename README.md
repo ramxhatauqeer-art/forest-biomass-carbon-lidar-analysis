@@ -79,8 +79,6 @@ Consequently, the results are more useful for interpreting relative spatial patt
 Author
 
 MSc Environmental Planning, Technische Universität Berlin
-
-
 ## Project Visuals
 
 ### GIS Workflow
@@ -95,4 +93,4 @@ MSc Environmental Planning, Technische Universität Berlin
 
 ![Temporal comparison of aboveground biomass in Hainich National Park](images/hainich_temporal_agb_comparison.png)
 
-Research interests: Forest ecology, remote sensing, LiDAR, forest biomass, carbon dynamics and geospatial analysis.
+
